@@ -1,0 +1,19 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://dreamsfactory.com/sitemap.xml
+
+# Disallow admin areas (if any)
+Disallow: /admin/
+Disallow: /private/
+
+# Allow all crawlers to access CSS and JS files
+Allow: /static/
+Allow: /assets/
+Allow: /*.css$
+Allow: /*.js$
+
+# Crawl-delay for respectful crawling
+Crawl-delay: 1
+
